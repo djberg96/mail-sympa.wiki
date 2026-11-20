@@ -1,7 +1,7 @@
 # mail-sympa
 
 `mail-sympa` provides a Ruby interface to the Sympa mailing list server's SOAP API.
-These pages describe the 1.3.0 source tree, which uses Savon 2.x and Nokogiri.
+These pages describe version 1.3.0+, which uses Savon 2.x and Nokogiri.
 
 ## Install and connect
 
