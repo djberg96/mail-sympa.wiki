@@ -7,9 +7,8 @@ These pages describe version 1.3.0+, which uses Savon 2.x and Nokogiri.
 ## Install and connect
 
 ```sh
->gem install mail-sympa
+> gem install mail-sympa
 ```
-
 ```ruby
 require 'mail/sympa' # 'mail-sympa' is also supported
 
